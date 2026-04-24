@@ -522,7 +522,6 @@
         float liquidFlow = 0.015 * uGlassLiquidFlow * uSpeedMultiplier;
         float rimLightWidth = 0.05;
         float glassEdgeWidth = 0.025;
-        
         float brightnessPhase = smoothstep(0.8, 1.0, progress);
         float rimLightIntensity = 0.08 * (1.0 - brightnessPhase) * uGlassEdgeGlow * uGlobalIntensity;
         float glassEdgeOpacity = 0.06 * (1.0 - brightnessPhase) * uGlassEdgeGlow;
